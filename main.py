@@ -12,11 +12,10 @@ import os
 # baking powder plus a squeeze of lemon in the milk gives
 # lift without a soda taste.
 line = (
-    "Whisk 200g flour, 2 tsp baking powder and a pinch of salt "
-    "with 300ml milk, a squeeze of lemon and 1 egg until just "
-    "lumpy, rest 10 minutes, ladle onto a medium-hot buttered "
-    "pan, flip when bubbles pop and edges set, serve with "
-    "brown butter."
+    "Whisk 200g flour, 2 tsp baking powder and salt with "
+    "300ml milk, lemon and 1 egg until just lumpy, rest 10 "
+    "minutes, fry in a medium-hot buttered pan, flip when "
+    "bubbles pop, serve with brown butter."
 )
 
 # Brief checks: one sentence, at most 200 characters.
